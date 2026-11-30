@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the working paper and the NGFS/IIASA data."
+title: "CI-SALM v2: Climate-Integrated Stochastic ALM for a Defined-Benefit Pension Fund"
+authors:
+  - family-names: Singh
+    given-names: Kartikeya
+version: 2.0.0
+preferred-citation:
+  type: article
+  title: "Climate Transition Risk and the Funding Ratio Tail: A Climate-Integrated Stochastic ALM for a Defined Benefit Pension Fund"
+  authors:
+    - family-names: Singh
+      given-names: Kartikeya
+  journal: "SSRN Working Paper 7688243"
+  year: 2026
+  doi: "10.2139/ssrn.7688243"

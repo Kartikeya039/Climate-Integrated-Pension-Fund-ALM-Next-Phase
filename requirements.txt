@@ -1,0 +1,9 @@
+# Versions used to produce results/ (Python 3.14.3)
+numpy==2.4.3
+pandas==2.3.3
+scipy==1.17.1
+matplotlib==3.10.8
+pytest==9.2.0
+# Getting the NGFS data (choose one route, see data/README.md):
+pyam-iamc==3.3.2   # automatic download from IIASA
+# openpyxl         # only to import manual XLSX exports
